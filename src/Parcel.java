@@ -33,5 +33,9 @@ public abstract class Parcel {
     public int getSendDay() {
         return sendDay;
     }
+
+    public int getWeight() {
+        return weight;
+    }
 }
 
